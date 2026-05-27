@@ -1,3 +1,13 @@
+<!--/*
+* File: table.html
+* Author: Szép Andor
+* Copyright: 2026, Szép Andor
+* Group: Szoft IN
+* Date: 2026-05-27
+* Github: https://github.com/andorbandi/
+* Licenc: MIT
+*/-->
+
 <!DOCTYPE html>
 <html lang="hu">
 <head>
@@ -21,11 +31,19 @@
     </ul>
   </nav>
   
-  <div class="container">
-    <h1>Lista</h1>
-    <p>
-      Sip generated project
-    </p>
+  <div class="container mt-5">
+    <h1>Kutatók</h1>
+    <table class="table table-striped table-hover">
+        <thead>
+            <tr>
+                <th>Név</th>
+                <th>Szakterület</th>
+                <th>Intézmény</th>
+                <th>Tapasztalat (év)</th>
+            </tr>
+        </thead>
+        <tbody id="researchersBody"></tbody>
+    </table>
   </div>
     
     <script type="module" src="src/app.js"></script>
